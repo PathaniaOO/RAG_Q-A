@@ -1,0 +1,56 @@
+# Environment
+.env
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environment
+.venv/
+venv/
+ENV/
+env/
+
+# Streamlit
+.streamlit/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# System / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Cache
+.cache/
+*.sqlite
+
+# Model caches
+/huggingface/
+/transformers/
+/torch_cache/
+/sentence_transformers/
+
+# Database dumps
+*.sql
+*.dump
+
+# Backup files
+*.bak
+*.swp
+*~
+
+# Output
+*.png
+*.jpg
+*.pdf
